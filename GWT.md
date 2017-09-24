@@ -1,12 +1,11 @@
 * What are some advantages for the Model-View-Presenter pattern?
-
-** Loose coupling: The presenter / controlelr are intermediatery between the model and view. This allows teh model to be developed independently from the view
-** Clear Separation of concerns: 
- *** UI - responsible for rendering UI components
-*** Presenter / Controller : responsible for reacting to UI Events and interation with model 
-*** Models : stores business behavior and state management 
-** Easily testable : since all major components are isolated, it is easy to write unit test cases. This is easpecialy true when the Presenter inetracts with the view using an interface.
-** Code Reuse.
+* * Loose coupling: The presenter / controlelr are intermediatery between the model and view. This allows teh model to be developed independently from the view
+* * Clear Separation of concerns: 
+ * * * UI - responsible for rendering UI components
+* * * Presenter / Controller : responsible for reacting to UI Events and interation with model 
+* * * Models : stores business behavior and state management 
+* * Easily testable : since all major components are isolated, it is easy to write unit test cases. This is easpecialy true when the Presenter inetracts with the view using an interface.
+* * Code Reuse.
 
 * How can you test a GWT application?
 
