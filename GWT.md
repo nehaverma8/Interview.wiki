@@ -1,6 +1,14 @@
 * What are some advantages for the Model-View-Presenter pattern?
+** Loose coupling: The presenter / controlelr are intermediatery between the model and view. This allows teh model to be developed independently from the view
+** Clear Separation of concerns: 
+ *** UI - responsible for rendering UI components
+*** Presenter / Controller : responsible for reacting to UI Events and interation with model 
+*** Models : stores business behavior and state management 
+** Easily testable : since all major components are isolated, it is easy to write unit test cases. This is easpecialy true when the Presenter inetracts with the view using an interface.
+** Code Reuse.
 
 * How can you test a GWT application?
+
 * Describe what a GWT generator does
 * What are some benefits of using CssResource, ImageResource, TextResource, etc.
 * Serialization and Un-serialization. What is required of a user defined class for it to be serializable?
@@ -11,3 +19,15 @@
 * ScrollListener,TableListener,TabListener,TreeListener 
 * What is AsyncCallback Interface?
 * What is GWT Sever Side RemoteServiceServlet?
+* What is GWTTestCase 
+
+***
+
+* What is the difference between MVC and MVP Pattern
+** MVP:
+*** View is more loosely coupled to the model.Presenter is responsbel for binding the model and view.
+*** Easier to unit test
+*** View and presenter mapping is one to one
+
+Links : `https://www.infragistics.com/community/blogs/todd_snyder/archive/2007/10/17/mvc-or-mvp-pattern-whats-the-difference.aspx`
+
