@@ -1,4 +1,5 @@
 * What are some advantages for the Model-View-Presenter pattern?
+
 ** Loose coupling: The presenter / controlelr are intermediatery between the model and view. This allows teh model to be developed independently from the view
 ** Clear Separation of concerns: 
  *** UI - responsible for rendering UI components
