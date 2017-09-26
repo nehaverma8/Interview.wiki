@@ -61,3 +61,6 @@ In js, a private method is very ineffieienct; A copy of the method is maintained
 https://www.codementor.io/nihantanu/21-essential-javascript-tech-interview-practice-questions-answers-du107p62z
 https://career.guru99.com/top-85-javascript-interview-questions/
 https://www.toptal.com/javascript/interview-questions
+
+* Event Bubbling
+When an event happens on an element, first the handlers on it are called, then on its parents, and then on its parents and so on.
