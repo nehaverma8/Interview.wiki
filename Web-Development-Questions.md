@@ -14,7 +14,7 @@ CSS Resetting removes padding, margins etc that browser adds by default like h1,
 CSS normalization is to make sure all html elements render consistently in all browsers.
 
 * Diff between display inline inline-block and block
-Display property describes how an element will be displayed. There is a default display property for each elemtn. Display: block: The element starts on a new line and takes the entire width available to it. Eg. <div> , <h1> , <header>, <footer> etc.
+Display property describes how an element will be displayed. There is a default display property for each elemtn. Display: block: The element starts on a new line and takes the entire width available to it. Eg. <div>, <h1> , <header>, <footer> etc.
 Display: inline: does not start on a new line and takes only that much width as needed. <span>, <a>, <img> 
 e.g li {
     display: inline;
@@ -105,3 +105,10 @@ maintain independence
 easier to write your own code. 
 
 * Explain hoisting 
+
+* Explain const and let
+const and let are scoped in the block that you are in.
+ 
+* Explain null, undeclared, undefined
+undeclared is use a variable that has not be declared; 
+undefined where it is declared but not inistalized. 
